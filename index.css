@@ -250,41 +250,6 @@ header .bio {
     color: var(--text);
 }
 
-.stat-strip {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin-top: 54px;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-}
-
-.stat {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    padding: 20px 0;
-}
-
-.stat + .stat {
-    border-left: 1px solid var(--line);
-    padding-left: 24px;
-}
-
-.stat-num {
-    font-size: 1.75rem;
-    font-weight: 600;
-    letter-spacing: -0.03em;
-    line-height: 1.1;
-}
-
-.stat-label {
-    font-family: var(--mono);
-    font-size: 0.66rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--muted);
-}
-
 footer .meta {
     font-size: 0.72rem;
     letter-spacing: 0.08em;
@@ -333,27 +298,6 @@ a:focus-visible {
     .when {
         justify-self: start;
         margin-top: 4px;
-    }
-
-    .stat-strip {
-        margin-top: 40px;
-    }
-
-    .stat {
-        padding: 16px 0;
-    }
-
-    .stat + .stat {
-        padding-left: 14px;
-    }
-
-    .stat-num {
-        font-size: 1.35rem;
-    }
-
-    .stat-label {
-        font-size: 0.58rem;
-        letter-spacing: 0.06em;
     }
 }
 
