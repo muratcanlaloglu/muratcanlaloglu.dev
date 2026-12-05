@@ -158,7 +158,8 @@ main {
 .when {
     grid-column: 2;
     grid-row: 1 / span 3;
-    align-self: center;
+    align-self: start;
+    padding-top: 2px;
     justify-self: end;
     color: var(--muted);
     font-family: var(--mono);
@@ -338,7 +339,7 @@ a:focus-visible {
     line-height: 1.55;
 }
 
-.proof {
+.project .proof {
     margin-top: 12px;
     color: var(--muted);
     font-family: var(--mono);
