@@ -67,7 +67,7 @@ h1 {
 }
 
 .bio {
-    max-width: 42ch;
+    max-width: 54ch;
     margin-top: 18px;
     color: var(--muted);
     font-size: 1.05rem;
@@ -157,7 +157,7 @@ main {
 
 .when {
     grid-column: 2;
-    grid-row: 1 / span 2;
+    grid-row: 1 / -1;
     align-self: center;
     justify-self: end;
     color: var(--muted);
@@ -296,4 +296,66 @@ a:focus-visible {
 
 .home-link:hover {
     border-color: var(--accent);
+}
+
+.hero-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+}
+
+.hero-links a {
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 2px;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.hero-links a:hover {
+    border-color: rgba(231, 195, 106, 0.55);
+}
+
+.hero-links .sep {
+    opacity: 0.45;
+}
+
+.entry-note {
+    max-width: 62ch;
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+.proof {
+    margin-top: 12px;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    opacity: 0.85;
+}
+
+.cert-line {
+    margin-top: 20px;
+    max-width: 68ch;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+footer a {
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+}
+
+footer a:hover {
+    color: var(--text);
+    border-color: rgba(231, 195, 106, 0.55);
 }

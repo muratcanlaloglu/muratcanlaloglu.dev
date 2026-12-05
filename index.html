@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>muratcan laloğlu</title>
-    <meta name="description" content="muratcan laloğlu — AI/ML engineer in Istanbul. Deep learning, computer vision, and LLMs.">
+    <meta name="description" content="muratcan laloğlu — AI/ML engineer in Istanbul. Enterprise RAG, vLLM-served open-source LLMs, voice agents, and computer vision in production.">
     <meta name="author" content="muratcan laloğlu">
     <meta name="theme-color" content="#0c0c0b">
     <meta name="color-scheme" content="dark">
@@ -15,7 +15,7 @@
     <meta property="og:site_name" content="muratcan laloğlu">
     <meta property="og:url" content="https://muratcanlaloglu.dev/">
     <meta property="og:title" content="muratcan laloğlu — ai / ml engineer">
-    <meta property="og:description" content="Focused on deep learning, computer vision, and LLMs. Building production systems and open source.">
+    <meta property="og:description" content="Enterprise AI that ships on-premises: RAG assistants, open-source LLMs served with vLLM, voice agents, and computer vision on 20+ live camera streams.">
     <meta property="og:image" content="https://muratcanlaloglu.dev/og.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
     <meta name="twitter:site" content="@muratcanlaloglu">
     <meta name="twitter:creator" content="@muratcanlaloglu">
     <meta name="twitter:title" content="muratcan laloğlu — ai / ml engineer">
-    <meta name="twitter:description" content="Focused on deep learning, computer vision, and LLMs. Building production systems and open source.">
+    <meta name="twitter:description" content="Enterprise AI that ships on-premises: RAG assistants, open-source LLMs served with vLLM, voice agents, and computer vision on 20+ live camera streams.">
     <meta name="twitter:image" content="https://muratcanlaloglu.dev/og.png">
     <meta name="twitter:image:alt" content="muratcan laloğlu — ai / ml engineer, istanbul">
 
@@ -39,7 +39,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="index.css?v=6">
+    <link rel="stylesheet" href="index.css?v=7">
 
     <script type="application/ld+json">
     {
@@ -49,8 +49,9 @@
         "alternateName": "muratcan laloğlu",
         "url": "https://muratcanlaloglu.dev/",
         "image": "https://muratcanlaloglu.dev/og.png",
+        "email": "mailto:muratlaloglu9@gmail.com",
         "jobTitle": "AI/ML Engineer",
-        "description": "Focused on deep learning, computer vision, and LLMs. Building production systems and open source.",
+        "description": "Enterprise AI that ships on-premises: RAG assistants, open-source LLMs served with vLLM, voice agents, and computer vision on 20+ live camera streams.",
         "worksFor": { "@type": "Organization", "name": "Mina Yapay Zeka Çözümleri" },
         "alumniOf": [
             { "@type": "CollegeOrUniversity", "name": "Yıldız Teknik Üniversitesi" },
@@ -58,7 +59,8 @@
             { "@type": "CollegeOrUniversity", "name": "Haliç Üniversitesi" }
         ],
         "address": { "@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR" },
-        "knowsAbout": ["Deep Learning", "Computer Vision", "Large Language Models", "PyTorch", "FastAPI"],
+        "knowsAbout": ["Large Language Models", "RAG", "AI Agents", "vLLM", "Computer Vision", "Object Detection", "Voice AI", "PyTorch", "FastAPI"],
+        "knowsLanguage": ["Turkish", "English"],
         "sameAs": [
             "https://x.com/muratcanlaloglu",
             "https://github.com/muratcanlaloglu",
@@ -75,8 +77,13 @@
         <header>
             <p class="role"><span class="dot" aria-hidden="true"></span>ai / ml engineer · istanbul</p>
             <h1>muratcan laloğlu</h1>
-            <p class="bio">Focused on deep learning, computer vision, and LLMs. Building production systems and open source.</p>
-            <p class="skills">python · pytorch · computer vision · llms · fastapi</p>
+            <p class="bio">I build enterprise AI that ships on-premises: RAG assistants, open-source LLMs served with vLLM across multiple GPUs, voice agents, and computer vision on 20+ live camera streams.</p>
+            <p class="skills">python · pytorch · vllm · rag · agents · computer vision · fastapi</p>
+            <p class="hero-links">
+                <a href="mailto:muratlaloglu9@gmail.com">muratlaloglu9@gmail.com</a>
+                <span class="sep" aria-hidden="true">·</span>
+                <a href="/cv.pdf" download>cv (pdf)</a>
+            </p>
             <nav class="socials" aria-label="socials">
                 <a href="https://x.com/muratcanlaloglu" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
                     <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm297.1 84L257.3 234.6 379.4 396H283.8L209 298.1 123.3 396H75.8l111-126.9L69.7 116h98l67.7 89.5L313.6 116h47.5zM323.3 367.6L153.4 142.9H125.1L296.9 367.6h26.3z"/></svg>
@@ -94,6 +101,28 @@
         </header>
 
         <main>
+            <section id="projects" aria-labelledby="projects-heading">
+                <h2 id="projects-heading">selected work</h2>
+                <div class="projects">
+                    <a class="project" href="https://github.com/muratcanlaloglu/moonlabel" target="_blank" rel="noopener noreferrer">
+                        <div class="project-body">
+                            <h3>MoonLabel</h3>
+                            <p>Auto-labelling for object-detection and caption datasets with any vision model — Moondream, GPT, Gemini, Claude, or fully offline on vLLM and Ollama. Python library plus a React UI; exports YOLO, COCO, VOC and captions.</p>
+                            <p class="proof">pypi v0.2.2 · 3.1k downloads · 9 releases</p>
+                        </div>
+                        <span class="project-meta">GitHub <span aria-hidden="true">↗</span></span>
+                    </a>
+                    <a class="project" href="https://huggingface.co/spaces/muratcanlaloglu/TurkishDecisionBenchmark" target="_blank" rel="noopener noreferrer">
+                        <div class="project-body">
+                            <h3>Turkish Decision Benchmark</h3>
+                            <p>A leaderboard for typed-decision models on hard Turkish. 396 cases across 8 domains and 10 phenomena, built with 69 minimal-edit contrast pairs so no surface shortcut beats the baseline.</p>
+                            <p class="proof">41 models ranked · 354 scored cases</p>
+                        </div>
+                        <span class="project-meta">Space <span aria-hidden="true">↗</span></span>
+                    </a>
+                </div>
+            </section>
+
             <section id="experience" aria-labelledby="experience-heading">
                 <h2 id="experience-heading">experience</h2>
                 <ul class="entries">
@@ -101,11 +130,13 @@
                         <h3>AI/ML Engineer</h3>
                         <p>Mina Yapay Zeka Çözümleri</p>
                         <span class="when">2024 —</span>
+                        <p class="entry-note">On-premises RAG assistants and open-source LLMs served with vLLM (multi-GPU, tensor parallelism, quantization). Agents wired into SAP RFCs and enterprise APIs; voice assistants on STT/TTS; vision on 20+ concurrent camera streams.</p>
                     </li>
                     <li class="entry">
-                        <h3>Data Analytics Intern</h3>
+                        <h3>IT Intern</h3>
                         <p>Metro İstanbul</p>
                         <span class="when">2022</span>
+                        <p class="entry-note">Dataset cleaning, analysis and reporting in SQL and Pandas; infrastructure support across internal systems.</p>
                     </li>
                 </ul>
             </section>
@@ -114,46 +145,27 @@
                 <h2 id="education-heading">education</h2>
                 <ul class="entries">
                     <li class="entry">
-                        <h3>Electronics and Communications Engineering</h3>
-                        <p>Yıldız Teknik Üniversitesi · master’s</p>
+                        <h3>MSc, Electronics and Communications Engineering</h3>
+                        <p>Yıldız Technical University</p>
                         <span class="when">2026 —</span>
                     </li>
                     <li class="entry">
-                        <h3>Computer Engineering</h3>
-                        <p>Biruni Üniversitesi</p>
+                        <h3>BSc, Computer Engineering</h3>
+                        <p>Biruni University</p>
                         <span class="when">2022 — 2024</span>
                     </li>
                     <li class="entry">
                         <h3>Computer Programming</h3>
-                        <p>Haliç Üniversitesi</p>
+                        <p>Haliç University</p>
                         <span class="when">2020 — 2022</span>
                     </li>
                 </ul>
-            </section>
-
-            <section id="projects" aria-labelledby="projects-heading">
-                <h2 id="projects-heading">projects</h2>
-                <div class="projects">
-                    <a class="project" href="https://github.com/muratcanlaloglu/moonlabel" target="_blank" rel="noopener noreferrer">
-                        <div class="project-body">
-                            <h3>MoonLabel</h3>
-                            <p>An object-detection labelling tool powered by Moondream VLM.</p>
-                        </div>
-                        <span class="project-meta">GitHub <span aria-hidden="true">↗</span></span>
-                    </a>
-                    <a class="project" href="https://huggingface.co/spaces/muratcanlaloglu/TurkishDecisionBenchmark" target="_blank" rel="noopener noreferrer">
-                        <div class="project-body">
-                            <h3>Turkish Decision Benchmark</h3>
-                            <p>A benchmark and public leaderboard for typed decision models on difficult Turkish.</p>
-                        </div>
-                        <span class="project-meta">Space <span aria-hidden="true">↗</span></span>
-                    </a>
-                </div>
+                <p class="cert-line">Machine Learning and Deep Learning specialisations — Stanford University &amp; DeepLearning.AI, on Coursera.</p>
             </section>
         </main>
 
         <footer>
-            <p>&copy; 2026 muratcan laloğlu</p>
+            <p>&copy; 2026 muratcan laloğlu · <a href="mailto:muratlaloglu9@gmail.com">muratlaloglu9@gmail.com</a> · <a href="/cv.pdf" download>cv</a></p>
         </footer>
     </div>
 </body>
