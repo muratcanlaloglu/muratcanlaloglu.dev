@@ -109,6 +109,13 @@ h1 {
     transform: translateY(-2px);
 }
 
+.socials svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+
 main {
     display: grid;
     gap: 52px;
@@ -274,4 +281,19 @@ a:focus-visible {
     * {
         transition: none !important;
     }
+}
+
+.home-link {
+    display: inline-block;
+    margin-top: 26px;
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(231, 195, 106, 0.35);
+}
+
+.home-link:hover {
+    border-color: var(--accent);
 }
