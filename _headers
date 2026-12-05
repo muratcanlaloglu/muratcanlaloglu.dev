@@ -24,8 +24,8 @@
 /icon-512.png
   Cache-Control: public, max-age=604800
 
-/og.png
-  Cache-Control: public, max-age=604800
+/og-card.png
+  Cache-Control: public, max-age=3600
 
 /cv.pdf
   Cache-Control: public, max-age=3600
