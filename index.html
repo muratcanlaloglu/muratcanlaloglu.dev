@@ -36,7 +36,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
 
-    <link rel="stylesheet" href="index.css?v=13">
+    <link rel="stylesheet" href="index.css?v=14">
 
     <script type="application/ld+json">
     {
@@ -50,8 +50,8 @@
         "jobTitle": "AI/ML Engineer",
         "description": "AI/ML engineer in Istanbul building on-premises LLM systems, enterprise AI agents and real-time computer vision for 30+ camera streams.",
         "worksFor": { "@type": "Organization", "name": "Mina AI" },
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Yıldız Teknik Üniversitesi" },
         "alumniOf": [
-            { "@type": "CollegeOrUniversity", "name": "Yıldız Teknik Üniversitesi" },
             { "@type": "CollegeOrUniversity", "name": "Biruni Üniversitesi" },
             { "@type": "CollegeOrUniversity", "name": "Haliç Üniversitesi" }
         ],
@@ -81,7 +81,7 @@
         <div class="hero">
             <div class="role">AI/ML Engineer · Istanbul</div>
             <h1>Muratcan Laloğlu</h1>
-            <p>I build AI systems that run on company hardware, from language models on multi-GPU servers to vision models on NVIDIA Jetson.</p>
+            <p>I build and deploy AI systems for enterprises, from on-premises LLMs and AI agents to real-time computer vision and edge AI on NVIDIA Jetson.</p>
             <figure>
                 <img src="horizon.webp" width="2400" height="560" alt="" fetchpriority="high">
             </figure>
@@ -91,7 +91,7 @@
             <h2 id="projects-heading">Selected work</h2>
             <details>
                 <summary><small>01</small><span>MoonLabel</span><em>7k+ downloads</em></summary>
-                <p>A Python library and React interface for labelling images with vision models. It runs offline with vLLM or Ollama and exports YOLO, COCO, VOC and caption datasets. MoonLabel has 7k+ downloads on PyPI. <a href="https://github.com/muratcanlaloglu/moonlabel">GitHub ↗</a></p>
+                <p>A Python library and React interface for labelling images with vision models. It runs offline with vLLM or Ollama and exports YOLO, COCO, VOC and caption datasets. MoonLabel has 7k+ downloads on PyPI. <a href="https://github.com/muratcanlaloglu/moonlabel">GitHub ↗</a> · <a href="https://pypi.org/project/moonlabel/">PyPI ↗</a></p>
             </details>
             <details>
                 <summary><small>02</small><span>Turkish Decision Benchmark</span><em>41 models ranked</em></summary>
@@ -102,8 +102,8 @@
                 <p>I built object and defect detection systems for industrial inspection, monitored 30+ camera streams in real time and optimized models for NVIDIA Jetson.</p>
             </details>
             <details>
-                <summary><small>04</small><span>Enterprise AI Infrastructure</span><em>On premises</em></summary>
-                <p>I deployed open-source language models across multiple GPUs with vLLM, built document search with OCR and embeddings, and connected AI agents to SAP and internal APIs.</p>
+                <summary><small>04</small><span>Enterprise AI Infrastructure</span><em>Multi-GPU inference</em></summary>
+                <p>I deployed open-source LLMs across multiple GPUs with vLLM. I built on-premises RAG assistants that use OCR and embeddings to search internal documents and connected AI agents to SAP and enterprise APIs.</p>
             </details>
         </section>
 
@@ -113,14 +113,14 @@
                 <li class="entry">
                     <h3>AI/ML Engineer</h3>
                     <p>Mina AI</p>
-                    <span class="when">2024 —</span>
+                    <span class="when">2024 – Present</span>
                     <dl class="focus-areas">
                         <dt>LLM infrastructure</dt>
-                        <dd>Optimized inference with tensor parallelism, quantization and GPU memory management.</dd>
+                        <dd>Used tensor parallelism to split models across GPUs and quantization to reduce GPU memory requirements.</dd>
                         <dt>Enterprise AI</dt>
                         <dd>Connected agents to SAP via RFCs and to internal REST APIs. Built voice assistants and deployed applications with SSO and role-based access.</dd>
                         <dt>Computer vision &amp; edge AI</dt>
-                        <dd>Developed real-time industrial inspection systems and optimized object and defect detection models for NVIDIA Jetson.</dd>
+                        <dd>Built industrial inspection systems that monitor 30+ camera streams in real time and optimized detection models for NVIDIA Jetson.</dd>
                     </dl>
                 </li>
                 <li class="entry">
@@ -138,7 +138,7 @@
                 <li class="entry">
                     <h3>MSc, Electronics and Communications Engineering</h3>
                     <p>Yıldız Technical University</p>
-                    <span class="when">2026 —</span>
+                    <span class="when">2026 – Present</span>
                 </li>
                 <li class="entry">
                     <h3>BSc, Computer Engineering</h3>
@@ -151,7 +151,15 @@
                     <span class="when">2020 — 2022</span>
                 </li>
             </ul>
-            <p class="cert-line">Machine Learning and Deep Learning specialisations — Stanford University &amp; DeepLearning.AI, on Coursera.</p>
+            <p class="cert-line">
+                <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/ZE4P89AYXXYZ">Machine Learning ↗</a> — Stanford University &amp; DeepLearning.AI<br>
+                <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/CFH4342P58QM">Deep Learning ↗</a> — DeepLearning.AI
+            </p>
+        </section>
+
+        <section id="exploring" aria-labelledby="exploring-heading">
+            <h2 id="exploring-heading">Currently exploring</h2>
+            <p>I’m exploring how small changes in Turkish phrasing affect LLM decisions and how to run multimodal models efficiently on edge devices.</p>
         </section>
     </main>
 

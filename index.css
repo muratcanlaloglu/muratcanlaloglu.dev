@@ -375,3 +375,12 @@ footer span {
     }
 
 }
+
+.cert-line a {
+    color: var(--accent);
+    line-height: 2;
+}
+
+#exploring p {
+    max-width: 65ch;
+}
